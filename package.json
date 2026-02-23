@@ -1,0 +1,26 @@
+{
+  "name": "belajar-bun-dasar",
+  "version": "1.0.0",
+  "private": true,
+  "module": "index.ts",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/express": "^5.0.6",
+    "@types/react": "^19.2.14"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@belajar/address": "workspace:*",
+    "@belajar/contact": "workspace:*",
+    "@belajar/user": "workspace:*",
+    "express": "^5.2.1",
+    "react": "^19.2.4",
+    "winston": "^3.19.0"
+  }
+}

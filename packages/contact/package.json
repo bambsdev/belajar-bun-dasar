@@ -1,0 +1,13 @@
+{
+  "name": "@belajar/contact",
+  "version": "1.0.0",
+  "private": true,
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
